@@ -1,0 +1,7 @@
+venv/
+amazon_venv/
+.env/
+__pycache__/
+*.pyc
+node_modules/
+
