@@ -26,6 +26,12 @@ This project is a Python-based web scraper that extracts fan product data from a
 
 ---
 
+## Sample output
+
+![Output](sample/output.png)
+
+---
+
 ## 📂 Project Structure
 
 ```id="m39dk2"
@@ -44,8 +50,8 @@ project/
 ### 1️⃣ Clone the repository
 
 ```bash id="a8c1pz"
-git clone https://github.com/your-username/your-repo-name.git
-cd your-repo-name
+git clone git remote add origin https://github.com/ahmmodshihab/e-commerce-scraper.git
+cd e-commerce-scraper
 ```
 
 ### 2️⃣ Create virtual environment
