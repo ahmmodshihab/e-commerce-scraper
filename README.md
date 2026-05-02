@@ -115,22 +115,10 @@ Add your screenshots here:
 ![Output](screenshots/output.png)
 ```
 
----
-
-## ⚠️ Disclaimer
-
-This project is created for **educational purposes only**. Always respect the target website’s terms of service before scraping.
 
 ---
 
-## 💡 Future Improvements
 
-* Add pagination support (scrape multiple pages)
-* Handle dynamic content (Playwright/Selenium)
-* Export data to database (MySQL/MongoDB)
-* Add error handling & logging
-
----
 
 ## 👨‍💻 Author
 
